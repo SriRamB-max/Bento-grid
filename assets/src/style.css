@@ -1,0 +1,320 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+
+*,
+*::before,
+*::after {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "DM Sans", sans-serif;
+    font-size: 1.125rem;
+    font-weight: 400;
+    background-color: hsl(0, 3%, 93%);
+    color: hsl(0, 0%, 100%);
+}
+
+.container-1 {
+    margin: 1rem;
+    background-color: hsl(256, 67%, 59%);
+    color: hsl(0, 0%, 100%);
+    border-radius: 0.6rem;
+    text-align: center;
+}
+
+.content {
+    padding: 2rem;
+}
+
+h1 {
+    font-size: 3.125rem;
+    font-weight: 500;
+    text-align: center;
+    line-height: 3rem;
+}
+
+.x {
+    color: hsl(39, 100%, 71%);
+}
+
+.faster {
+    font-style: italic;
+}
+
+.star {
+    width: 70%;
+    height: 2rem;
+    margin-top: 1.5rem;
+}
+
+.container-2 {
+    margin: 1rem;
+    background-color: hsl(0, 0%, 100%);
+    border-radius: 0.6rem;
+}
+
+.followers {
+    padding: 1rem;
+}
+
+.accounts {
+    width: 90%;
+}
+
+h2 {
+    color: hsl(0, 0%, 7%);
+    font-weight: 500;
+    font-size: 1.4rem;
+    line-height: 1.5rem;
+    padding-top: 0.5rem;
+}
+
+.container-3 {
+    margin: 1rem;
+    background-color: hsl(39, 100%, 71%);
+    border-radius: 0.6rem;
+}
+
+.schedule {
+    padding: 1rem;
+    padding-bottom: 0;
+}
+
+h3 {
+    color: hsl(0, 0%, 7%);
+    font-weight: 500;
+    font-size: 1.4rem;
+}
+
+.img-container {
+    width: 90%;
+    height: 100%;
+    overflow: hidden;
+}
+
+.img-schedule {
+    width: 80%;
+    height: 100%;
+    transform: translate(1px, 45px);
+}
+
+.container-4 {
+    margin: 1rem;
+    background-color: hsl(254, 88%, 90%);
+    border-radius: 0.6rem;
+}
+
+.time {
+    padding: 1rem;
+}
+
+h4 {
+    color: hsl(0, 0%, 7%);
+    font-weight: 500;
+    font-size: 1.4rem;
+    padding-left: 1rem;
+    padding-bottom: 1rem;
+}
+
+.post {
+    width: 100%;
+    height: 100%;
+}
+
+.post-content {
+    color: hsl(0, 0%, 7%);
+    text-align: center;
+    padding-top: 1rem;
+}
+
+.container-5 {
+    margin: 1rem;
+    background-color: hsl(256, 67%, 59%);
+    border-radius: 0.6rem;
+}
+
+.grow {
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.grow-followers {
+    width: 80%;
+    height: 100%;
+    margin: 0 auto;
+}
+
+.grow-content {
+    margin-top: 1.5rem;
+    padding: 1rem 2rem;
+    line-height: 2.2rem;
+    font-weight: 500;
+    font-size: 2.5rem;
+}
+
+.container-6 {
+    margin: 1rem;
+    background-color: hsl(0, 0%, 100%);
+    border-radius: 0.6rem;
+}
+
+.growth {
+    padding: 1rem;
+}
+
+.growth-percentage {
+    color: hsl(0, 0%, 7%);
+    font-weight: 500;
+    font-size: 3rem;
+    padding-bottom: 1rem;
+}
+
+.growth-content {
+    color: hsl(0, 0%, 7%);
+    padding-bottom: 1rem;
+}
+
+.audience-growth {
+    width: 50%;
+    height: 60%;
+}
+
+.container-7 {
+    margin: 1rem;
+    background-color: hsl(31, 66%, 93%);
+    border-radius: 0.6rem;
+}
+
+.create-post {
+    padding: 1rem;
+}
+
+h5,
+h6 {
+    color: hsl(0, 0%, 7%);
+    font-weight: 500;
+    font-size: 2rem;
+}
+
+.quicker {
+    font-style: italic;
+    color: hsl(256, 67%, 59%);
+}
+
+.create-post-img {
+    padding: 1.5rem 0;
+    width: 60%;
+    height: 60%;
+}
+
+.container-8 {
+    margin: 1rem;
+    background-color: hsl(39, 100%, 71%);
+    border-radius: 0.6rem;
+}
+
+.ai {
+    padding: 1rem;
+}
+
+.ai-content {
+    width: 70%;
+    height: 80%;
+    padding-top: 1rem;
+}
+
+@media (width >= 38em) {
+    .grid {
+        display: grid;
+        grid-template-columns: repeat(2, auto);
+        grid-template-rows: repeat(2, auto);
+        grid-auto-flow: column;
+    }
+}
+
+@media (width >=56.25em) {
+    .grid {
+        display: grid;
+        grid-template-columns: repeat(3, auto);
+        grid-template-rows: repeat(3, auto);
+        grid-auto-flow: column;
+    }
+
+    .container-1 {
+        grid-column: 2;
+
+    }
+
+    .container {
+        height: 90%;
+        grid-column: 2;
+        display: flex;
+    }
+
+    .container-2 {
+        width: 80%;
+        height: 80%;
+        overflow: hidden;
+    }
+
+    .accounts {
+        width: 140%;
+    }
+
+    .container-3 {
+        height: 80%;
+        overflow: hidden;
+    }
+    .img-schedule {
+        transform: translate(1px, 12px);
+    }
+
+    .container-4 {
+        height: 88%;
+        grid-column: 3;
+        grid-row: 1/3;
+    }
+
+    .flex {
+        display: flex;
+        flex-direction: row-reverse;
+        grid-column: 2/4;
+    }
+
+    .grow {
+        flex-direction: row;
+    }
+
+    .grow-followers {
+        width: 30%;
+        height: 40%;
+    }
+
+    .grow-content {
+        margin: 0;
+    }
+
+    .last-container {
+        display: flex;
+        flex-direction: column;
+        grid-column: 1;
+        grid-row: 1/4;
+    }
+
+    .post {
+        width: 90%;
+        height: 50%;
+    }
+
+    .container-7, 
+    .container-8 {
+        height: 100%;
+    }
+
+    .star {
+        height: 2.5rem;
+    }
+}
